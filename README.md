@@ -2,6 +2,10 @@
 
 把完整 Jellyfin Web 嵌入 PotPlayer 的“直播/VOD”WebView2 面板，并在 Jellyfin 中点击播放时直接交给 PotPlayer。
 
+![PotPlayer 右侧嵌入 Jellyfin Web](docs/screenshot.png)
+
+截图中的媒体库为演示用公有领域影片；实际使用时显示你自己的 Jellyfin 内容。
+
 ## 要求
 
 - Windows 10/11
