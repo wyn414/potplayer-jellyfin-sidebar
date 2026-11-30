@@ -1,0 +1,9 @@
+{
+  "name": "potplayer-jellyfin-sidebar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Embed Jellyfin Web in PotPlayer's Live/VOD WebView2 panel and hand playback to PotPlayer.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
